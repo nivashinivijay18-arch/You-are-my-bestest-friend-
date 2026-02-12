@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Krithi ♾️</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: linear-gradient(#ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      max-width: 400px;
+      margin: 80px auto;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      color: #e60073;
+    }
+
+    h2 {
+      color: #ff3366;
+    }
+
+    p {
+      color: #444;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    button {
+      background: #e60073;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-size: 16px;
+      margin-top: 15px;
+    }
+
+    .heart {
+      position: fixed;
+      top: -10px;
+      font-size: 20px;
+      animation: fall 5s linear infinite;
+      color: red;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(100vh); opacity: 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Background music -->
+  <audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="card">
+    <h1>Happy Valentine’s Day ❤️</h1>
+    <h2>Krithi ♾️</h2>
+
+    <p>
+      You are the best gift I have ever got in my life.
+      You are my everything, my happiness, my comfort.
+    </p>
+
+    <p>
+      No matter what happens,  
+      you will always be my **forever** ♾️
+    </p>
+
+    <button onclick="showMessage()">
+      Click for a surprise 💌
+    </button>
+  </div>
+
+  <script>
+    function showMessage() {
+      alert("You are my forever, my constant, my heart ❤️");
+    }
+
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "❤️";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 5000);
+    }
+
+    setInterval(createHeart, 300);
+  </script>
+
+</body>
+</html>
